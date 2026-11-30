@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { VEHICLE_CATALOG } from '../src/showroom/vehicle-catalog.js';
 
-const outputDir = '../docs/reports';
+const outputDir = '../docs/reports/research';
 const jsonPath = path.join(outputDir, 'vehicle-model-inventory.json');
 const summaryPath = path.join(outputDir, 'vehicle-model-inventory.txt');
 
