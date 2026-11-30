@@ -2,9 +2,9 @@
     import * as THREE from 'three';
 import { createVehicleScanner } from './vehicle-scanning/vehicle-scanner.js';
     import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-    import { createVehicleManager } from '../vehicle-manager.js';
-    import { createHandController } from './hand-controller.js';
-import { createGestureRecognizer } from './gesture-recognition.js';
+    import { createVehicleManager } from './vehicle/vehicle-manager.js';
+    import { createHandController } from './hand-tracking/hand-controller.js';
+import { createGestureRecognizer } from './hand-tracking/gesture-recognition.js';
     import './showroom/showroom.css';
     import { createShowroom } from './showroom/showroom.js';
     import { VEHICLE_CATALOG } from './showroom/vehicle-catalog.js';
