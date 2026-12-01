@@ -199,6 +199,7 @@ const report = path.join(
   root,
   'docs',
   'reports',
+  'diagnostics',
   `cockpit-geometry-world-bounds-${stamp}.txt`
 );
 
