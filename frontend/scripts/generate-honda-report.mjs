@@ -10,7 +10,7 @@ const modelPath = path.join(
 );
 const outputPath = path.join(
   projectRoot,
-  'docs/reports/Honda_CBR650R_component_report.txt'
+  'docs/reports/component-reports/Honda_CBR650R_component_report.txt'
 );
 
 const file = fs.readFileSync(modelPath);
