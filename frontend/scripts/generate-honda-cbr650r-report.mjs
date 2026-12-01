@@ -6,7 +6,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 const PROJECT_ROOT = path.resolve(process.cwd(), '..');
 const OUTPUT_FILE = path.join(
   PROJECT_ROOT,
-  'docs/reports/Honda_CBR650R_component_report.txt'
+  'docs/reports/component-reports/Honda_CBR650R_component_report.txt'
 );
 
 const IGNORED_DIRECTORIES = new Set([
