@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 
 const modelPath = 'public/models/sedan.glb';
-const outputPath = '../docs/reports/sedan-cockpit-inspection.txt';
+const outputPath = '../docs/reports/diagnostics/sedan-cockpit-inspection.txt';
 
 if (!fs.existsSync(modelPath)) {
   console.error(`Model not found: ${modelPath}`);
