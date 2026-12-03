@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 
-const input = 'docs/reports/vehicle-model-inventory.json';
-const output = 'docs/reports/vehicle-cockpit-candidates.txt';
+const input = 'docs/reports/research/vehicle-model-inventory.json';
+const output = 'docs/reports/research/vehicle-cockpit-candidates.txt';
 
 const inventory = JSON.parse(fs.readFileSync(input, 'utf8'));
 
