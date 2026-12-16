@@ -5,49 +5,54 @@
 </p>
 
 <p align="center">
-  <strong>An interactive computer vision system for exploring, controlling, disassembling, manipulating, and reassembling 3D vehicles using natural hand gestures.</strong>
+  <strong>CONTROL · EXPLORE · DISASSEMBLE · MANIPULATE · REASSEMBLE</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Faniel-7/morphdrive-3d">Repository</a> •
-  <a href="#features">Features</a> •
-  <a href="#getting-started">Getting Started</a> •
-  <a href="#roadmap">Roadmap</a> •
-  <a href="#contributing">Contributing</a>
+  An interactive computer vision system for controlling, exploring, disassembling, and manipulating 3D vehicles through real-time hand gestures.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-Active%20Development-0878D1" alt="Active Development">
-  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-yellow" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Three.js-3D%20Rendering-black" alt="Three.js">
-  <img src="https://img.shields.io/badge/MediaPipe-Computer%20Vision-blue" alt="MediaPipe">
-  <img src="https://img.shields.io/badge/Platform-Web-brightgreen" alt="Web">
+  <img src="https://img.shields.io/badge/Project-Active%20Development-0878D1?style=for-the-badge" alt="Active Development">
+  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=for-the-badge&logo=javascript" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Three.js-3D%20Rendering-black?style=for-the-badge&logo=threedotjs" alt="Three.js">
+  <img src="https://img.shields.io/badge/MediaPipe-Computer%20Vision-blue?style=for-the-badge" alt="MediaPipe">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Faniel-7/morphdrive-3d">GitHub Repository</a> ·
+  <a href="https://github.com/Faniel-7">GitHub Profile</a> ·
+  <a href="https://www.linkedin.com/in/faniel-negasi/">LinkedIn</a>
 </p>
 
 ---
 
 ## 🚀 About MorphDrive 3D
 
-What if you could explore a vehicle, take it apart, inspect its components, and put it back together without touching a mouse or keyboard?
+What if you could explore a vehicle, take it apart, inspect its internal components, and eventually put it back together using nothing but your hands?
 
 **MorphDrive 3D** is an experimental computer vision and interactive 3D visualization project that explores this possibility.
 
-The project combines real-time hand tracking, Three.js-powered 3D environments, and gesture-based interaction to create a more natural way of interacting with virtual vehicles.
+It combines real-time hand tracking, Three.js-powered 3D environments, and gesture-based interaction to create a more natural way of interacting with virtual vehicles.
 
-Rather than treating a 3D model as something you can only rotate and observe, MorphDrive aims to make it an interactive environment where users can explore vehicle structures, separate components, manipulate individual parts, and eventually reassemble complete models using natural hand movements.
+Instead of treating a 3D model as something you can only rotate and observe, MorphDrive aims to turn it into an interactive environment where users can explore vehicle structures, separate components, manipulate individual parts, and eventually reassemble complete models.
 
-The project is currently in its prototype stage, with several systems already implemented and others actively being developed.
+### A small disclaimer about the development hardware 😂
 
-### The idea
+This project is being developed on an HP laptop with a 5th-generation Intel Core i3, 8 GB RAM, and Intel HD Graphics 5500.
 
-- 👋 Use natural hand movements to interact with a virtual environment.
-- 🚗 Explore different 3D vehicles.
-- 🔧 Separate vehicles into their components.
-- 🔍 Inspect mechanical structures and assemblies.
-- 🧩 Manipulate individual components in 3D space.
-- 🔄 Reassemble vehicles through interactive controls.
+Let's just say the laptop and Three.js have had some serious negotiations.
 
-The long-term goal is to move beyond conventional 3D vehicle viewing and explore a more intuitive approach to virtual engineering.
+Sometimes rendering a complex 3D vehicle feels like asking a calculator to launch a spaceship. If the frame rate occasionally needs a coffee break, please understand. The laptop is doing its best. 😂
+
+But that's part of the challenge. Building something ambitious with limited hardware makes performance optimization an important part of the project.
+
+**The hardware might be old, but the ambition isn't.**
+
+MorphDrive is still evolving. Some systems are implemented, others are experimental, and several ambitious ideas are waiting for their turn.
+
+This is only the beginning.
 
 ---
 
@@ -56,12 +61,13 @@ The long-term goal is to move beyond conventional 3D vehicle viewing and explore
 - [About MorphDrive 3D](#-about-morphdrive-3d)
 - [The Story Behind the Project](#-the-story-behind-the-project)
 - [Features](#-features)
-- [Supported Vehicle Categories](#-supported-vehicle-categories)
+- [Vehicle Showroom](#-vehicle-showroom)
+- [Vehicle Component Exploration](#-vehicle-component-exploration)
 - [Technology Stack](#-technology-stack)
 - [Project Architecture](#-project-architecture)
 - [Getting Started](#-getting-started)
 - [Running the Application](#-running-the-application)
-- [Development and Testing Pages](#-development-and-testing-pages)
+- [Development and Testing Environments](#-development-and-testing-environments)
 - [How It Works](#-how-it-works)
 - [Roadmap](#-roadmap)
 - [Beyond Vehicles: The Future of Virtual Engineering](#-beyond-vehicles-the-future-of-virtual-engineering)
@@ -83,60 +89,91 @@ Traditional 3D applications commonly depend on a mouse, keyboard, or specialized
 
 MorphDrive explores an alternative: using computer vision to understand human hand movements and connect them to a 3D environment.
 
-The project started with vehicle exploration and component disassembly. As development progressed, it grew into a broader combination of:
+The project began with vehicle exploration and component disassembly. As development progressed, it grew into a broader combination of:
 
-- Computer vision.
-- Hand landmark detection.
+- Computer vision and hand landmark detection.
+- Real-time gesture interaction experiments.
 - 3D anatomical hand visualization.
-- Real-time 3D rendering.
-- Vehicle model analysis.
-- Component hierarchy exploration.
-- Experimental vehicle disassembly and reassembly.
+- Vehicle model exploration.
+- Vehicle component and mesh analysis.
+- Spatial geometry inspection.
+- Experimental cockpit environments.
+- Component separation and restoration systems.
 
-This is still an evolving project. Some systems are more mature than others, and the complete gesture-controlled engineering experience is a long-term goal.
+The long-term objective is to move beyond conventional 3D vehicle viewing and explore a more intuitive approach to virtual engineering.
 
 ---
 
 ## ✨ Features
 
-### 1. Real-Time Hand Tracking
+### 1. 🖐️ Real-Time Hand Tracking
 
 MorphDrive uses **MediaPipe Tasks Vision** to detect and track hands through a webcam.
 
-Current implementation includes:
+The hand-tracking system works with detected hand landmarks and provides information that can be used to drive virtual hand movement and interaction.
+
+Current implementation and development include:
 
 - Webcam-based hand detection.
 - MediaPipe hand landmark detection.
 - 21 landmarks per detected hand.
-- Left and right hand identification.
-- Hand position and orientation information.
-- Camera preview with hand landmark visualization.
+- Left and right hand classification.
+- Hand position and orientation estimation.
+- Landmark visualization.
+- Dedicated hand-tracking test environment.
 - Integration with the Three.js environment.
 
-**Development status:** Implemented, with ongoing improvements to tracking stability, hand identity consistency, orientation, and simultaneous two-hand detection.
+Further work is being done to improve:
 
-### 2. 3D Anatomical Hand Visualization
+- Simultaneous two-hand tracking.
+- Left/right identity consistency.
+- Hand orientation and inclination.
+- Tracking stability.
+- Landmark-to-3D coordinate mapping.
+- Responsiveness and processing performance.
 
-The project includes a rigged 3D hand model that connects detected hand landmarks to a virtual anatomical hand.
+### 2. 🔷 Holographic 3D Hand Visualization
 
-Current implementation includes:
+MorphDrive goes beyond displaying tracking points.
+
+It includes a rigged 3D anatomical hand model designed to represent detected hands as virtual structures.
+
+The hand visualization system includes:
 
 - GLB-based rigged hand model.
-- Skeletal hand structure.
-- Finger-bone mapping.
-- Three.js-based hand rendering.
-- Holographic-style polygon visualization.
-- Hand movement and orientation mapping.
+- Anatomical skeletal structure.
+- Finger and joint bone mapping.
+- 21-landmark hand tracking integration.
+- Three.js-based 3D rendering.
+- Holographic polygon-style visualization.
+- Hand positioning and orientation experiments.
 
-The goal is to make the virtual hand feel like a natural extension of the user's real hand.
+The project uses a blue holographic visual style to make the virtual hand feel like an interactive engineering interface rather than a conventional tracking demonstration.
 
-### 3. Interactive 3D Vehicle Showroom
+The long-term goal is to make virtual hands behave as natural extensions of the user's real hands.
+
+### 3. 🚗 Interactive 3D Vehicle Showroom
 
 MorphDrive includes a multi-category vehicle showroom powered by Three.js.
 
-The current catalog contains 16 vehicle models:
+The showroom provides a central environment for selecting and exploring different 3D vehicle models.
 
-| Category | Models |
+Current capabilities include:
+
+- Category-based vehicle selection.
+- GLB model loading.
+- Interactive 3D vehicle viewing.
+- Vehicle management.
+- Camera navigation.
+- Vehicle-specific configuration.
+- Vehicle appearance customization.
+- Wireframe visualization.
+- Model inspection tools.
+- Experimental component interaction.
+
+The catalog contains vehicles from multiple engineering categories.
+
+| Category | Vehicle models |
 |---|---|
 | Cars | Sedan, Lamborghini Urus Performante, Ford F-150 Raptor, Lamborghini Centenario, Polestar 3, Skoda Elroq |
 | Motorcycles | BMW S1000 RR, Honda CBR650R, Kawasaki Ninja H2, Sports Bike |
@@ -144,71 +181,112 @@ The current catalog contains 16 vehicle models:
 | Helicopters | AH-64E Apache Guardian, Realistic Helicopter |
 | Trucks | MAN TGX |
 
-Current showroom capabilities include:
+The catalog is designed to grow as additional models and component configurations are introduced.
 
-- Category-based vehicle selection.
-- GLB model loading.
-- Interactive 3D vehicle viewing.
-- Vehicle appearance customization.
-- Wireframe visualization.
-- Vehicle inspection and management tools.
-- Application help panel and controls guide.
+### 4. ⚙️ Vehicle Component Analysis and Disassembly
 
-The amount of component-level interaction available depends on the structure and organization of each vehicle model.
+One of the central parts of MorphDrive is its vehicle component system.
 
-### 4. Vehicle Component Analysis and Disassembly
+A vehicle model is not simply one object. It can contain many meshes, materials, groups, and nested components.
 
-One of the central parts of MorphDrive is its experimental vehicle component system.
-
-The system is being developed to understand vehicle model hierarchies and separate meaningful mechanical assemblies.
+MorphDrive explores how these structures can be identified, inspected, and manipulated.
 
 Current development includes:
 
+- Vehicle mesh inspection.
+- Component hierarchy analysis.
+- Named component identification.
+- Mesh and material counting.
+- Geometry inspection.
+- Component spatial-position analysis.
 - Vehicle-specific explosion configurations.
-- Component hierarchy inspection.
-- Named component and assembly identification.
-- Renderable mesh analysis.
-- Component position preservation.
-- Experimental component separation.
-- Restoration of original component positions.
-- A specialized explosion workflow for the Sedan.
-- Hierarchy-based component configuration for the Kawasaki Ninja H2.
+- Component separation experiments.
+- Original-position preservation.
+- Component restoration.
+- Vehicle-specific configuration management.
 
-Not every vehicle currently has a complete or verified component configuration.
+The project also contains diagnostic and research utilities for examining vehicle models and identifying potential component structures.
 
-**Important:** Full independent gesture-controlled component selection, rotation, and manipulation are still development goals rather than finished features.
+Different models have different levels of organization. Some contain meaningful named components, while others contain merged or poorly named meshes.
 
-### 5. Experimental Polestar 3 Environment
+Consequently, the explosion system requires model-specific analysis and configuration.
 
-A separate Polestar 3 development page is available for experimenting with a model containing named component anchors and animation clips.
+**Important:** Component separation is not equally complete across all vehicle models. Some configurations are experimental, and universal component detection and reliable reassembly remain development goals.
 
-The environment explores:
+### 5. 🏎️ Vehicle-Specific Animation Experiments
 
-- Opening and closing vehicle doors.
-- Opening and closing the boot.
-- Playing available animation clips.
-- Testing component-anchor movement.
+MorphDrive also includes a separate Polestar 3 experimental environment.
+
+This environment is used to investigate model-specific animation and component interaction.
+
+Development experiments include:
+
+- Loading the vehicle model.
+- Inspecting available animation clips.
+- Testing vehicle component anchors.
+- Door animation experiments.
+- Boot animation experiments.
 - Restoring the original vehicle arrangement.
 
-This page is a separate testing environment, not a fully integrated feature of the main showroom.
+This is a separate testing environment rather than a complete feature integrated into every showroom vehicle.
+
+### 6. 🛩️ Cockpit Exploration and Geometry Inspection
+
+Vehicle exploration is not limited to external vehicle components.
+
+MorphDrive also includes experimental cockpit-related development.
+
+This area investigates how users could explore internal vehicle environments and understand their spatial structures.
+
+Development work includes:
+
+- Cockpit geometry inspection.
+- World-space bounding-box analysis.
+- Candidate cockpit component identification.
+- Camera positioning experiments.
+- Driving-view and front-seat positioning experiments.
+- Cockpit inspection reports.
+- Vehicle-specific geometry diagnostics.
+
+These experiments provide a foundation for more advanced internal vehicle exploration.
+
+### 7. 🧰 Development and Diagnostic Utilities
+
+MorphDrive includes supporting utilities for examining and understanding complex 3D vehicle models.
+
+These tools help identify problems that are difficult to see through the rendered model alone.
+
+Examples include:
+
+- Component report generation.
+- Vehicle model inventory.
+- Spatial geometry reports.
+- Cockpit geometry inspection.
+- Model hierarchy analysis.
+- Vehicle-specific research reports.
+- Python-based model analysis utilities.
+
+Reports are organized under `docs/reports/` into component reports, diagnostics, and research.
+
+These utilities are important because reliable component interaction depends on understanding the structure of the underlying 3D models.
 
 ---
 
-## 🚘 Supported Vehicle Categories
+## 🚘 Vehicle Showroom
 
-MorphDrive is designed around a flexible vehicle catalog rather than a single vehicle.
+MorphDrive is designed around multiple vehicle categories rather than a single vehicle model.
 
-The current models span:
+The current catalog includes:
 
-- 🚗 Cars
-- 🏍️ Motorcycles
-- ✈️ Aircraft
-- 🚁 Helicopters
-- 🚛 Trucks
+- 🚗 Cars.
+- 🏍️ Motorcycles.
+- ✈️ Aircraft.
+- 🚁 Helicopters.
+- 🚛 Trucks.
 
-More vehicle types and models can be added as development continues.
+Each model may require its own component configuration, geometry inspection, and interaction logic.
 
-The long-term intention is to make the component interaction system adaptable to different mechanical structures instead of relying on one fixed vehicle hierarchy.
+The long-term goal is to develop a reusable architecture that supports different mechanical structures without relying on a single fixed vehicle hierarchy.
 
 ---
 
@@ -216,21 +294,28 @@ The long-term intention is to make the component interaction system adaptable to
 
 | Technology | Purpose |
 |---|---|
-| JavaScript | Main application logic |
+| JavaScript (ES6+) | Main application logic |
 | Three.js | 3D rendering and interaction |
-| MediaPipe Tasks Vision | Real-time hand tracking |
+| MediaPipe Tasks Vision | Real-time hand landmark detection |
 | HTML5 | Application structure |
 | CSS3 | Interface styling |
-| Vite | Frontend development server |
-| Python | Supporting computer vision and model utilities |
-| GLB / glTF | 3D model and rigged hand assets |
-| Git and GitHub | Version control and collaboration |
+| Vite | Frontend development and build tooling |
+| Python | Supporting model-analysis utilities |
+| GLB / glTF | 3D vehicle and hand assets |
+| Git | Version control |
+| GitHub | Collaboration and project hosting |
+
+The main browser application is built with JavaScript, Three.js, and MediaPipe. Python utilities support development and model analysis rather than serving as a required backend for the main application.
 
 ---
 
 ## 🏗️ Project Architecture
 
-MorphDrive is organized into separate areas to make the project easier to maintain and expand.
+MorphDrive is organized into separate modules to keep the application maintainable as it grows.
+
+The main frontend entry point coordinates the vehicle manager, hand controller, showroom, and vehicle catalog.
+
+The project also separates vehicle-specific systems such as component explosion, scanning, and cockpit experimentation.
 
 ```text
 morphdrive-3d/
@@ -247,25 +332,26 @@ morphdrive-3d/
 ├── frontend/
 │   ├── public/
 │   │   └── models/
-│   │       ├── cars/
-│   │       ├── motorcycles/
-│   │       ├── aircraft/
-│   │       ├── helicopters/
 │   │       └── hand/
 │   │
 │   ├── scripts/
 │   │   └── python/
 │   │
 │   ├── src/
-│   │   ├── hand-tracking/
 │   │   ├── showroom/
-│   │   ├── vehicle/
+│   │   │   ├── showroom.js
+│   │   │   ├── showroom.css
+│   │   │   └── vehicle-catalog.js
+│   │   │
 │   │   ├── vehicle-explosion/
-│   │   ├── vehicle-scanning/
+│   │   │   ├── explosion-config.js
+│   │   │   └── explosion-manager.js
+│   │   │
 │   │   ├── cockpit-mode/
-│   │   ├── testing/
+│   │   │
 │   │   ├── main.js
-│   │   └── style.css
+│   │   ├── style.css
+│   │   └── vehicle-manager.js
 │   │
 │   ├── index.html
 │   ├── hand-preview.html
@@ -274,19 +360,18 @@ morphdrive-3d/
 │   ├── package.json
 │   └── package-lock.json
 │
-├── backend/
-├── tests/
+├── LICENSE
 ├── .gitignore
 └── README.md
 ```
 
-*This is a simplified architectural overview. Some directories contain additional modules, utilities, model assets, and configuration files. The project structure may evolve as development continues.*
+*This is a simplified architectural overview. Individual modules contain additional files, configurations, model assets, and testing utilities. The repository structure may evolve during development.*
 
 ---
 
-## 💻 Getting Started
+## ⚡ Getting Started
 
-### Requirements
+### Prerequisites
 
 Before running MorphDrive, make sure you have:
 
@@ -296,163 +381,171 @@ Before running MorphDrive, make sure you have:
 - A modern browser with WebGL support.
 - A webcam for hand tracking.
 
-A dedicated GPU is not mandatory for the prototype, although performance depends on your CPU, graphics hardware, model complexity, and available memory.
+A dedicated GPU is not mandatory for the prototype, although performance depends on CPU, graphics hardware, available memory, and model complexity.
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Faniel-7/morphdrive-3d.git
 ```
 
-### 2. Enter the project directory
+### 2. Enter the Project Directory
 
 ```bash
-cd morphdrive-3d
+cd morphdrive-3d/frontend
 ```
 
-### 3. Enter the frontend directory
-
-```bash
-cd frontend
-```
-
-### 4. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 npm install
 ```
 
----
-
-## ▶️ Running the Application
-
-Start the Vite development server:
+### 4. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-Open the local address displayed in your terminal.
+### 5. Open MorphDrive
 
-Usually, Vite provides:
+Open the local address printed in your terminal.
+
+Vite commonly uses:
 
 ```text
 http://localhost:5173/
 ```
 
-Allow webcam access when your browser requests permission.
+Allow webcam access when the browser requests permission.
+
+For webcam functionality, use localhost or a secure HTTPS connection.
 
 ### Production Build
 
-To create a production build:
+To generate the production build:
 
 ```bash
 npm run build
 ```
 
-Vite will generate the production files in the configured build output directory.
+Vite generates the production files in the configured output directory.
 
 ---
 
-## 🧪 Development and Testing Pages
+## 🧪 Development and Testing Environments
 
-MorphDrive includes separate pages for testing specific systems.
+MorphDrive contains separate pages for testing individual systems.
 
 | Page | URL | Purpose |
 |---|---|---|
-| Main Application | `/` | Main showroom and vehicle environment |
-| Hand Preview | `/hand-preview.html` | 3D anatomical hand visualization |
-| Hand Tracking Test | `/hand-test.html` | Webcam and hand landmark testing |
-| Polestar Test | `/polestar-test.html` | Experimental vehicle animation and component testing |
+| Main application | `/` | Main showroom and vehicle environment |
+| Hand preview | `/hand-preview.html` | 3D anatomical hand visualization |
+| Hand tracking test | `/hand-test.html` | Webcam and landmark detection experiments |
+| Polestar test | `/polestar-test.html` | Vehicle animation and component experiments |
 
-Start the development server before opening these pages.
-
-These environments help develop and test individual systems without requiring every experimental feature to be integrated into the main application.
+These environments help develop and test individual systems without requiring every experimental feature to be integrated into the main showroom.
 
 ---
 
 ## 🖐️ How It Works
 
-At a high level, MorphDrive combines three main systems:
+At a high level, MorphDrive combines computer vision, movement interpretation, and real-time 3D rendering.
 
 ### 1. Computer Vision
 
 The webcam captures the user's hand movements.
 
-MediaPipe detects hand landmarks and provides information about the hand's position and structure.
+MediaPipe detects hand landmarks and provides information about the position and structure of the detected hands.
 
-### 2. Movement Interpretation
+### 2. Landmark Processing
 
-The application processes the detected landmarks and uses them to drive the virtual hand representation and experimental interaction systems.
+The application processes detected landmarks and uses them to estimate hand position and orientation.
 
-### 3. 3D Environment
+This information can be mapped to the virtual hand representation and experimental interaction systems.
 
-Three.js renders the virtual environment, vehicle models, hand representation, and component systems.
+### 3. 3D Hand Representation
 
-The long-term objective is to connect these systems into a complete interaction loop:
+The detected hand information is connected to the rigged 3D hand model.
+
+The virtual hand is rendered inside the Three.js environment.
+
+### 4. Vehicle Interaction
+
+The vehicle environment loads and manages 3D models.
+
+Vehicle-specific configurations and component systems provide the foundation for separation, inspection, and restoration.
+
+The long-term interaction pipeline is:
 
 ```text
-Real Hand Movement
-        |
-        v
-Webcam Input
-        |
-        v
-MediaPipe Hand Detection
-        |
-        v
-Landmark Processing
-        |
-        v
-Gesture Recognition
-        |
-        v
-3D Interaction System
-        |
-        v
-Vehicle / Component Manipulation
+       Real Hand Movement
+               |
+               v
+          Webcam Input
+               |
+               v
+       MediaPipe Detection
+               |
+               v
+       Landmark Processing
+               |
+               v
+       Gesture Recognition
+               |
+               v
+       3D Interaction System
+               |
+               v
+       Vehicle / Component
+          Manipulation
 ```
 
-Some stages of this pipeline are implemented, while others remain under development.
+Some stages are already implemented, while others remain under development.
 
 ---
 
 ## 🗺️ Roadmap
 
-MorphDrive is a work in progress. The roadmap describes where development is heading, not a claim that every feature is already available.
+MorphDrive is an evolving project. This roadmap describes the intended direction of development rather than claiming every capability is already available.
 
 ### Phase 1 — Foundation
 
-- [x] Three.js-based application foundation.
-- [x] Multi-vehicle showroom.
-- [x] GLB vehicle loading.
+- [x] Three.js application foundation.
+- [x] Vehicle model loading.
+- [x] Multi-category vehicle showroom.
 - [x] MediaPipe hand landmark detection.
-- [x] Rigged 3D anatomical hand model.
-- [x] Initial hand visualization.
-- [x] Separate hand testing environments.
-- [x] Vehicle inspection and analysis utilities.
-- [x] Experimental vehicle component explosion system.
+- [x] 3D rigged anatomical hand model.
+- [x] Initial holographic hand visualization.
+- [x] Dedicated hand testing environments.
+- [x] Vehicle inspection utilities.
+- [x] Vehicle component analysis.
+- [x] Vehicle-specific explosion configuration experiments.
+- [x] Cockpit geometry inspection experiments.
+- [x] Separate vehicle animation testing environment.
 
 ### Phase 2 — Better Hand Interaction
 
 - [ ] More reliable simultaneous two-hand tracking.
-- [ ] Improved left/right hand identity consistency.
-- [ ] More accurate hand orientation.
-- [ ] Smoother movement and reduced tracking jitter.
+- [ ] Better left/right hand identity consistency.
+- [ ] Improved hand orientation and inclination.
+- [ ] Reduced tracking jitter.
+- [ ] Better responsiveness.
 - [ ] More reliable gesture recognition.
 - [ ] Gesture-based object selection.
-- [ ] Better hand-to-object interaction.
+- [ ] More accurate hand-to-object interaction.
 
 ### Phase 3 — Advanced Vehicle Interaction
 
-- [ ] More reliable component separation across vehicle models.
-- [ ] Individual component selection.
+- [ ] Improved component separation across vehicle models.
+- [ ] More reliable individual component identification.
+- [ ] Independent component selection.
 - [ ] Independent component movement.
 - [ ] Independent component rotation.
 - [ ] Gesture-controlled component manipulation.
-- [ ] Interactive vehicle reassembly.
-- [ ] Improved component hierarchy handling.
-- [ ] Better support for complex vehicle structures.
+- [ ] More reliable vehicle reassembly.
+- [ ] Better component hierarchy handling.
+- [ ] Improved support for complex mechanical assemblies.
 
 ### Phase 4 — Virtual Engineering Experiments
 
@@ -462,20 +555,23 @@ MorphDrive is a work in progress. The roadmap describes where development is hea
 - [ ] More advanced spatial manipulation.
 - [ ] Experimental assembly validation.
 - [ ] Interactive mechanical system exploration.
+- [ ] Physics-based interaction experiments.
 
 ### Phase 5 — Performance and Expansion
 
-- [ ] More vehicle models.
-- [ ] Improved model loading.
-- [ ] Optimized rendering.
+- [ ] Additional vehicle models.
+- [ ] Better model loading and memory management.
+- [ ] Optimized 3D rendering.
 - [ ] Efficient computer vision processing.
-- [ ] Lower CPU and memory usage.
-- [ ] Better performance on computers without dedicated GPUs.
-- [ ] Improved documentation and testing.
+- [ ] Improved performance on computers without dedicated GPUs.
+- [ ] More comprehensive documentation.
+- [ ] Expanded testing and validation.
 
 ---
 
 ## 🤖 Beyond Vehicles: The Future of Virtual Engineering
+
+### From Exploring Vehicles to Designing New Machines
 
 This is where the idea becomes much bigger.
 
@@ -483,164 +579,203 @@ Imagine designing a new vehicle, aircraft, robot, or mechanical device inside a 
 
 Instead of immediately manufacturing a physical prototype, an engineer could first explore the design in an interactive 3D environment.
 
-Think of the holographic engineering interfaces seen in science-fiction movies such as Iron Man.
+Think about the holographic engineering interfaces seen in science-fiction movies such as Iron Man.
 
 A user could:
 
 1. Load or create a 3D mechanical design.
-2. Separate it into individual components.
-3. Move, rotate, and position parts using natural hand gestures.
-4. Assemble components in a virtual environment.
-5. Inspect how different parts fit together.
-6. Identify potential collisions or mechanical interference.
-7. Experiment with alternative configurations.
-8. Use engineering simulation tools to investigate the design before physical prototyping.
+2. Explore its structure in a virtual environment.
+3. Separate it into individual components.
+4. Move, rotate, and reposition parts using natural hand gestures.
+5. Experiment with alternative configurations.
+6. Inspect how different components fit together.
+7. Detect potential collisions and mechanical interference.
+8. Reassemble the virtual design.
+9. Use engineering simulation tools to investigate the design before physical prototyping.
 
-This vision connects to several real engineering fields:
+### Is this actually possible?
+
+Yes. Many parts of this vision are technically achievable using existing technologies.
+
+| Capability | Feasibility |
+|---|---|
+| Holographic-style 3D interface on a display | Achievable |
+| Gesture-controlled component manipulation | Achievable |
+| Virtual mechanical assembly | Achievable |
+| Collision and interference detection | Achievable |
+| Mechanical movement simulation | Achievable with suitable physics models |
+| Structural stress analysis | Achievable with specialized simulation software |
+| Engineering design validation | Requires accurate models, data, and testing |
+| Movie-style free-floating holograms | Limited by current display technology |
+
+This direction connects to several established engineering fields:
 
 - **Virtual Prototyping:** Testing a design digitally before manufacturing.
 - **Digital Twins:** Virtual representations of physical systems.
-- **Computer-Aided Design (CAD):** Designing and modifying engineering models.
-- **Engineering Simulation:** Studying mechanical behavior using computational models.
-- **Human-Computer Interaction:** Making complex systems easier to control and explore.
+- **Computer-Aided Design (CAD):** Creating and modifying engineering models.
+- **Engineering Simulation:** Studying mechanical behavior computationally.
+- **Human-Computer Interaction:** Creating more natural ways to control complex systems.
+- **Robotics:** Connecting human movements with virtual and physical machines.
 
-### Is it actually possible?
+However, a model looking correctly assembled in 3D does not prove that the real machine will work.
 
-Yes, parts of this vision are already achievable using existing technologies.
+Real engineering validation requires accurate dimensions, material properties, tolerances, physical constraints, structural analysis, and often physical testing.
 
-| Idea | Technical feasibility |
+A complete engineering environment would require specialized tools and considerably more development.
+
+**This is a long-term vision for MorphDrive, not a feature currently implemented.**
+
+The ambition is to gradually move from simply viewing 3D vehicles toward interacting with, modifying, and experimenting with virtual engineering designs.
+
+---
+
+## 🎓 Who Can Benefit from MorphDrive?
+
+MorphDrive is being developed with potential applications across several technical and educational fields.
+
+| Field | Potential application |
 |---|---|
-| Holographic-style 3D interfaces | Feasible using conventional displays and 3D rendering |
-| Gesture-controlled assembly | Feasible |
-| Virtual component placement | Feasible |
-| Collision and interference detection | Feasible |
-| Mechanical movement simulation | Feasible with appropriate physics models |
-| Structural stress analysis | Feasible using specialized engineering simulation tools |
-| Real-world design validation | Requires accurate engineering data and physical testing |
-| Movie-style free-floating holograms | Still limited by current display technology |
+| Mechanical Engineering | Understanding mechanical structures, assemblies, and component relationships |
+| Automotive Engineering | Exploring vehicle components and mechanical configurations |
+| Aviation and Aerospace | Visualizing aircraft structures and internal components |
+| Robotics | Understanding mechanical structures and natural human-machine interaction |
+| Computer Science | Computer vision, gesture recognition, and 3D interaction |
+| Engineering Education | Interactive demonstrations of complex mechanical systems |
+| Industrial Design | Exploring 3D structures and virtual prototypes |
+| STEM Education | Making complex technical concepts more interactive and visual |
 
-There is an important distinction: a vehicle that looks correctly assembled in a 3D environment is not automatically a vehicle that will work in reality.
-
-Real engineering validation requires accurate dimensions, material properties, tolerances, physics models, and often physical testing.
-
-**This is a long-term research and development direction for MorphDrive, not a currently implemented capability.**
-
-The ambition is to explore how interactive computer vision and 3D environments could eventually become useful tools for mechanical, automotive, aviation, aerospace, and robotics engineering.
+The project is not currently a certified engineering simulation or professional training platform. These are potential applications and directions for further development.
 
 ---
 
 ## ⚠️ Known Limitations
 
-MorphDrive is an evolving prototype, and there are several limitations to be aware of.
+MorphDrive is an experimental project, and several challenges remain:
 
 - Hand tracking can be affected by lighting, camera quality, and hand positioning.
-- Simultaneous two-hand tracking and hand identity consistency still need improvement.
-- Some hand movements and orientations may not yet match the real hand perfectly.
+- Simultaneous two-hand tracking and hand identity consistency need improvement.
+- Hand orientation may not always match the real hand perfectly.
 - Different vehicle models have different internal mesh hierarchies.
-- Not every vehicle has a complete component configuration.
-- Vehicle disassembly and reassembly are not yet fully standardized across all models.
-- Full gesture-controlled component manipulation is still under development.
-- Performance depends on available CPU, GPU, memory, and model complexity.
+- Some models contain merged or poorly named components.
+- Component separation is not equally developed for every vehicle.
+- Reassembly and independent manipulation are not yet standardized across all models.
+- Large 3D models can affect loading times and frame rates.
+- Performance depends on the available CPU, GPU, and memory.
+- Some development environments are experimental.
 
-These limitations are part of the development process and help define the next engineering challenges.
+These limitations define important areas for continued development.
 
 ---
 
 ## ⚡ Hardware and Performance
 
-MorphDrive combines real-time computer vision with 3D rendering, so performance optimization matters.
+MorphDrive combines real-time computer vision with 3D rendering, so performance optimization is an important part of the project.
 
-The project is being developed with relatively limited hardware resources.
+The project is being developed on relatively limited hardware:
 
-And yes, here's the honest part:
+- HP laptop.
+- Intel Core i3, 5th generation.
+- 8 GB RAM.
+- Intel HD Graphics 5500.
+- Ubuntu 24.04.
 
-**My development laptop is an HP with a 5th-generation Intel Core i3, 8 GB RAM, and Intel HD Graphics 5500.**
+Let's be honest: this laptop was probably not designed with real-time computer vision and complex 3D vehicle rendering in mind.
 
-Let's just say the laptop and Three.js have had some serious negotiations. 😂
+But it is doing its best. 😂
 
-Sometimes rendering a vehicle feels like asking a calculator to launch a spaceship.
-
-But that's also part of the challenge.
-
-Developing on limited hardware encourages us to think carefully about:
+Developing under these constraints encourages careful attention to:
 
 - Lightweight rendering.
 - Efficient model loading.
 - Memory management.
-- Computer vision optimization.
 - Reduced unnecessary calculations.
-- Performance-conscious application design.
+- Computer vision optimization.
+- Performance-conscious architecture.
 
-The project is not perfect, and there are still many things to improve. This is only the beginning.
+The goal is not only to make MorphDrive work on powerful computers, but also to explore ways of making the experience accessible on more modest hardware.
 
-If your computer is better than mine, congratulations — you've already got a head start. 😂
+If your PC is better than mine, congratulations. You've already got a head start!
 
 ---
 
 ## 🤝 Contributing
 
-MorphDrive is an evolving project, and contributions are welcome.
+MorphDrive is an evolving open-source project, and contributions are welcome.
 
-Whether you're interested in computer vision, 3D development, mechanical engineering, aviation, robotics, or user interaction, there are many ways to contribute.
+Whether you are interested in computer vision, 3D development, mechanical engineering, aviation, robotics, or interactive technologies, there are many ways to contribute.
 
-Possible areas include:
+Possible contribution areas include:
 
 - Improving hand tracking and gesture recognition.
+- Improving simultaneous two-hand interaction.
 - Developing better 3D interaction systems.
-- Improving vehicle component detection.
+- Improving vehicle component identification.
 - Creating vehicle-specific component configurations.
 - Improving component separation and reassembly.
-- Optimizing performance.
+- Adding and testing 3D vehicle models.
+- Optimizing rendering and performance.
 - Improving the user interface.
 - Testing different vehicle models.
 - Improving documentation.
 - Suggesting new engineering applications.
 
-### How to contribute
+### How to Contribute
 
 1. Fork the repository.
 2. Create a new branch for your changes.
-3. Make your improvements.
+3. Implement your improvements.
 4. Test your changes.
 5. Commit your work with a clear commit message.
-6. Open a Pull Request describing what you changed.
+6. Open a Pull Request explaining your contribution.
 
-If you have an idea, improvement, or suggestion, feel free to open an issue.
+You can also open an issue to report bugs, suggest improvements, or discuss new ideas.
 
-Every contribution, whether large or small, can help the project grow.
+This project is still growing, and constructive feedback is always appreciated.
 
-And please remember: this project is still being built. Constructive feedback and new ideas are always appreciated.
+I hope your PC is doing better than mine. Development might be considerably less dramatic that way. 😂
+
+Every contribution, whether large or small, can help make MorphDrive better.
 
 ---
 
 ## 👨‍💻 About the Developer
 
-**Developed by Faniel-7**
+**Developed by Faniel Negasi**
 
-I'm a Computer Science student interested in computer vision, artificial intelligence, 3D environments, embedded systems, and interactive technologies.
+I'm a Computer Science student at Mekelle University interested in:
+
+- Computer Vision.
+- Artificial Intelligence.
+- 3D Development.
+- Robotics.
+- Embedded Systems.
+- Interactive Engineering Technologies.
 
 MorphDrive is an opportunity to bring several of these interests together in one practical project.
 
-My goal is not just to create another 3D viewer, but to experiment with more natural ways for people to interact with complex virtual systems.
+My goal is not simply to create another 3D vehicle viewer, but to experiment with more natural ways for people to interact with complex virtual systems.
 
 I'm particularly interested in the intersection of software engineering and real-world applications, especially in automotive, mechanical, aviation, aerospace, and robotics-related fields.
 
 - GitHub: [Faniel-7](https://github.com/Faniel-7)
+- LinkedIn: [Faniel Negasi](https://www.linkedin.com/in/faniel-negasi/)
 
 ---
 
 ## 📜 License
 
-No license has been selected for this project yet.
+MorphDrive 3D is released under the **MIT License**.
 
-Until a license is added to the repository, the project should not be assumed to grant permission for unrestricted reuse, modification, or redistribution.
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software, subject to the conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for the complete license text.
 
 ---
 
 <p align="center">
-  <strong>MorphDrive 3D</strong>
-  <br>
-  Exploring a more natural way to interact with the virtual engineering world.
-  <br><br>
-  <em>This is only the beginning. Let's build something bigger.</em>
+  <strong>Built with curiosity, code, and a laptop that refuses to retire.</strong>
+</p>
+
+<p align="center">
+  <em>MorphDrive 3D — This is only the beginning. Let's build something bigger.</em>
 </p>
